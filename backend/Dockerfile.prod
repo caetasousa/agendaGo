@@ -24,7 +24,7 @@ RUN CGO_ENABLED=0 go build -tags timetzdata -ldflags="-s -w" -o /bin/api ./cmd/a
 # conserto possível no lugar — foi exatamente o que aconteceu com a imagem de
 # migrations (ver Dockerfile.migrations). Como o portão do CI só trava em CRITICAL,
 # nada força esta linha a subir: conferir a aba Security a cada release do Alpine.
-FROM alpine:3.24
+FROM alpine:3.25
 
 # certificados TLS (chamadas HTTPS de saída) e usuário sem privilégios
 RUN apk add --no-cache ca-certificates && \
